@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Calculator</title>
+</head>
+<body style="text-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+    <h1>Basic Calculator</h1>
+    <div style="border: 2px solid rgb(71, 70, 70); box-shadow: 20px 20px 40px rgba(0, 0, 0, 0.3);width: 400px;
+    height: 300px; border-radius: 5px; justify-content: center;align-items: center;">
+        <h2 id="input1"></h2>
+        <h2 id="input2"></h2>
+        <h2 id="operator"></h2>
+        <h2 id="result"></h2>
+    </div>
+    <script>  
+        let n1= Number(prompt("Enter First Number: "));
+        let n2= Number(prompt("Enter Second Number: "));
+        let oper= prompt("Enter Operator (+, -, *, /, %): ");
+        let result;
+        switch(oper){
+            case '+': result=n1+n2;break;
+            case '-': result=n1-n2;break;
+            case '*': result=n1*n2;break;
+            case '/': result=n1/n2;break;
+            case '%': result=n1%n2;break;
+            default: alert("Invalide Operator");break;
+        }
+        document.getElementById('input1').innerHTML='First Input: '+n1;
+        document.getElementById('input2').innerHTML='Second Input: '+n2;
+        document.getElementById('operator').innerHTML='Operator used: '+oper;
+        document.getElementById('result').innerHTML='Result: '+result;
+    </script>
+</body>
+</html>
